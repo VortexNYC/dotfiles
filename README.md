@@ -1,3 +1,4 @@
+<!-- E2E test: 2026-08-31T18:15:08Z -->
 # PlasmaPOS DevPod Dotfiles
 
 Shared configuration for all PlasmaPOS cloud development environments. Automatically applied to every DevPod workspace via the `--dotfiles` flag.
